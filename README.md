@@ -21,6 +21,7 @@
 <link rel="alternate" hreflang="x-default" href="https://joker69-indo.github.io/" />
 <meta name="google-site-verification" content="wxm6TpxJlOWFYRH7IPireuhqTbVjfJZX-8lXJSntFco" />
 <meta name="google-site-verification" content="ozZ5HNgmpGcxUxke_oiKcEmfo0q5MO9ptBhZLL8m1O8" />
+  <meta name="google-site-verification" content="ozZ5HNgmpGcxUxke_oiKcEmfo0q5MO9ptBhZLL8m1O8" />
 <meta name="google-site-verification" content="ArEfft9mg9ebvXF8FRk7cvrYpAcV9DNf4XATb2KCnWA" />
 <link rel="stylesheet" href="https://assets.teepublic.com/assets/bundles/product-27efacddfffc4e9541c100011b9e0cf4258b53d4bd8386ac5e37135f3cd07974.css" media="all" />
 <link as='font' crossorigin='anonymous' href='https://assets.teepublic.com/assets/Roobert-Medium-88ba78029f73fa9f18e1e3c31c1f076acdc49223af70a78b2ea4bdbab8168283.woff2' rel='preload' type='font/woff2'>
